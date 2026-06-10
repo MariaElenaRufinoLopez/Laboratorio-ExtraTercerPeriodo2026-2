@@ -1,82 +1,31 @@
-Si se realiza la descarga del repositorio como .zip, los archivos dentro de la carpeta de External Libraries no se descargaran completa, debido a la configuración de git lts, se anexa una liga a drive en donde se puede encontrar la carpeta completa con todos los archivos, remplazar en la ubicación correcta.
+# ExtraOrdinario – Proyecto de Computación Gráfica e IHC
 
-https://drive.google.com/drive/folders/1Qpw_c-z50NlG6221SU-IFCxFxRJXP1LQ?usp=drive_link
+Este repositorio contiene el proyecto completo desarrollado para la evaluación del periodo extraordinario.  
+No es necesario descargar archivos externos: todo el código, librerías, shaders y recursos ya están incluidos aquí.
 
+## Video demostrativo
+Puedes ver el funcionamiento del escenario 3D, las animaciones y el sistema de iluminación en el siguiente enlace:  
+[Video del proyecto en Google Drive](https://drive.google.com/file/d/11EpdT9GCBzsJOSJP7bzuSOeQ_fn1P_3T/view?usp=sharing)
 
-https://drive.google.com/file/d/14APYc-izvPk7rnUJ3VNd3cjtCv1a9U6b/view?usp=drive_link
+## Estado del proyecto
+- Proyecto listo para ejecutarse directamente.  
+- Incluye librerías y dependencias necesarias.  
+- Compatible con Visual Studio 2026 en configuración `Release | x86`.  
 
-Ubicación donde se debe de remplazar la carpeta:
-ExtraOrdinario/External Libraries
+## Estructura del repositorio
+- `/ExtraOrdinario`: Código fuente (`.cpp`, `.h`).  
+- `/ExtraOrdinario/Shaders`: Archivos de shaders.  
+- `/ExtraOrdinario/Release`: Carpeta de salida de compilación.  
+- `[NombreDelEjecutable].exe`: Ejecutable principal.  
 
-
-De igual forma si no se descargan todos los modelos se anexa la liga para poder descargar directamente la carpeta completa
-https://drive.google.com/file/d/1MM-H1WGtk8vUuZrf5WIHrfhuBZF-019m/view?usp=drive_link
-
-Ubicación donde se debe de remplazar la carpeta:
-ExtraOrdinario/ExtraOrdinario/ModelsExtra
-
-
-
-En caso de tener problemas con la configuración del proyecto, leer las siguiente sección:
-
-Dentro de la configuración del proyecto en visual studio se debe de configurar los diccionarios que se utilizaran.
-
-
-
-
-
-De tener algún error se debe de verificar la sección de C/C++ y en el apartado de Additional Include directories agregar los siguientes:
-
-
-
-$(SolutionDir)External Libraries\\GLFW\\Include
-
-$(SolutionDir)External Libraries\\GLEW\\Include
-
-$(SolutionDir)External Libraries\\assimp\\Include
-
-$(SolutionDir)External Libraries\\glm
-
-$(SolutionDir)External Libraries\\SOIL2\\Include
-
-
-
-
-
-De igual forma se debe de configurar la sección de Linker, en el apartado de Linker->General->AdditionalLibraryDirectories,  se debe de encontrar lo siguiente:
-
-
-
-$(SolutionDir)External Libraries\\GLFW\\lib-vc2015
-
-$(SolutionDir)External Libraries\\GLEW\\lib\\Release\\Win32
-
-$(SolutionDir)External Libraries\\SOIL2\\lib
-
-$(SolutionDir)External Libraries\\assimp\\lib
-
-
-
-Y en la sección de Linker->Input->AdditionalDependencies,  se debe de encontrar lo siguiente:
-
-glfw3.lib
-
-opengl32.lib
-
-glew32.lib
-
-soil2-debug.lib
-
-assimp-vc140-mt.lib
-
-
-
-Es necesario configurar la plataforma de solución como x86.
-
-
-
-cualquier duda o problema, comunicarse al correo joserapath@gmail.com
-
+## Controles principales
+- W, A, S, D: Movimiento de la cámara.  
+- Mouse: Rotación de la vista.
+  
+## Ejecución rápida
+1. Descarga o clona el repositorio.  
+2. Verifica que los modelos y texturas estén en las rutas correctas.  
+3. Ejecuta el archivo `.exe` para iniciar el escenario 3D.  
 
 
 
